@@ -1,6 +1,6 @@
 cask "duosound" do
   version "1.0"
-  sha256 "6f2907dad59c6e2285f882bfe052a420daed830fbca43d4b9f63ed2b60c082b1"
+  sha256 "a6731a8be14e4b7ee6ecbb650fd9a1f6faf888b932a6219dbd4026fbbb5a2fd4"
 
   url "https://github.com/tejastelkar/duosound/releases/download/v#{version}/DuoSound-#{version}.dmg"
   name "DuoSound"
